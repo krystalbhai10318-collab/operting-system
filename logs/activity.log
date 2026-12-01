@@ -1,0 +1,68 @@
+2026-11-30 04:21:39 | INFO    | main: --auto run started
+2026-11-30 04:21:40 | INFO    | analysis: CPU comparison written (4 datasets)
+2026-11-30 04:21:40 | INFO    | analysis: memory results written
+2026-11-30 04:21:40 | INFO    | analysis: deadlock results written (safe=True)
+2026-11-30 04:21:40 | INFO    | analysis: disk results written (3 queues)
+2026-11-30 04:21:40 | ERROR   | main: dataset file not found: does_not_exist.json
+2026-11-30 04:21:40 | INFO    | main: interactive session started
+2026-11-30 04:21:40 | WARNING | menu: invalid input - P1: burst time must be an integer > 0
+2026-11-30 04:21:40 | INFO    | cpu: compared 1 processes, q=4, best wait=FCFS
+2026-11-30 04:21:40 | INFO    | main: session ended by user
+2026-11-30 04:21:40 | INFO    | main: interactive session started
+2026-11-30 04:21:40 | INFO    | main: EOF on stdin
+2026-11-30 04:21:41 | INFO    | main: interactive session started
+2026-11-30 04:21:41 | WARNING | menu: invalid choice 'abc'
+2026-11-30 04:21:41 | INFO    | main: session ended by user
+2026-11-30 04:21:41 | INFO    | main: --auto run started
+2026-11-30 04:21:41 | INFO    | analysis: CPU comparison written (4 datasets)
+2026-11-30 04:21:42 | INFO    | analysis: memory results written
+2026-11-30 04:21:42 | INFO    | analysis: deadlock results written (safe=True)
+2026-11-30 04:21:42 | INFO    | analysis: disk results written (3 queues)
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | INFO    | cpu: compared 5 processes, q=4, best wait=SRTF
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | INFO    | memory: paging refs=20 frames=3 faults={'FIFO': 15, 'LRU': 12, 'OPT': 9}
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | INFO    | memory: partition allocation compared
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | INFO    | deadlock: safe=True sequence=['P1', 'P3', 'P4', 'P0', 'P2']
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | INFO    | storage: disk compared, head=53, best=SSTF
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | WARNING | menu: invalid input - P1: burst time must be an integer > 0
+2026-11-30 04:21:42 | WARNING | menu: invalid input - process: 'abc' contains a non-integer
+2026-11-30 04:21:42 | INFO    | cpu: compared 1 processes, q=4, best wait=FCFS
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | INFO    | bash: sysinfo.sh ok
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:42 | INFO    | main: interactive session started
+2026-11-30 04:21:42 | INFO    | bash: log_summary.sh ok
+2026-11-30 04:21:42 | INFO    | main: session ended by user
+2026-11-30 04:21:43 | INFO    | main: --auto run started
+2026-11-30 04:21:43 | INFO    | analysis: CPU comparison written (4 datasets)
+2026-11-30 04:21:44 | INFO    | analysis: memory results written
+2026-11-30 04:21:44 | INFO    | analysis: deadlock results written (safe=True)
+2026-11-30 04:21:44 | INFO    | analysis: disk results written (3 queues)
+2026-11-30 04:21:44 | ERROR   | main: dataset file not found: does_not_exist.json
+2026-11-30 04:21:44 | INFO    | main: interactive session started
+2026-11-30 04:21:44 | WARNING | menu: invalid input - P1: burst time must be an integer > 0
+2026-11-30 04:21:44 | INFO    | cpu: compared 1 processes, q=4, best wait=FCFS
+2026-11-30 04:21:44 | INFO    | main: session ended by user
+2026-11-30 04:21:44 | INFO    | main: interactive session started
+2026-11-30 04:21:44 | INFO    | main: EOF on stdin
+2026-11-30 04:21:44 | INFO    | main: interactive session started
+2026-11-30 04:21:44 | WARNING | menu: invalid choice 'abc'
+2026-11-30 04:21:44 | INFO    | main: session ended by user
+2026-11-30 04:21:44 | INFO    | main: --auto run started
+2026-11-30 04:21:45 | INFO    | analysis: CPU comparison written (4 datasets)
+2026-11-30 04:21:45 | INFO    | analysis: memory results written
+2026-11-30 04:21:45 | INFO    | analysis: deadlock results written (safe=True)
+2026-11-30 04:21:46 | INFO    | analysis: disk results written (3 queues)

@@ -1,0 +1,21 @@
+dataset,algorithm,avg_waiting,avg_turnaround,avg_response,context_switches
+A: mixed (sample),FCFS,11.00,16.60,11.00,4.0
+A: mixed (sample),SJF,7.80,13.40,7.80,4.0
+A: mixed (sample),SRTF,6.40,12.00,3.80,6.0
+A: mixed (sample),RR(q=4),13.00,18.60,6.40,8.0
+A: mixed (sample),PRIORITY,10.20,15.80,10.20,4.0
+B: convoy effect,FCFS,20.60,27.80,20.60,4.0
+B: convoy effect,SJF,20.20,27.40,20.20,4.0
+B: convoy effect,SRTF,4.40,11.60,2.00,5.0
+B: convoy effect,RR(q=4),7.00,14.20,4.60,5.0
+B: convoy effect,PRIORITY,20.60,27.80,20.60,4.0
+C: all arrive at 0,FCFS,13.00,19.20,13.00,4.0
+C: all arrive at 0,SJF,8.60,14.80,8.60,4.0
+C: all arrive at 0,SRTF,8.60,14.80,8.60,4.0
+C: all arrive at 0,RR(q=4),16.00,22.20,7.20,9.0
+C: all arrive at 0,PRIORITY,13.60,19.80,13.60,4.0
+D: 30 random (mean),FCFS,23.48,30.14,23.48,9.0
+D: 30 random (mean),SJF,16.83,23.49,16.83,9.0
+D: 30 random (mean),SRTF,16.03,22.69,14.98,10.1
+D: 30 random (mean),RR(q=4),30.85,37.51,11.85,19.3
+D: 30 random (mean),PRIORITY,23.20,29.86,23.20,9.0

@@ -1,0 +1,19 @@
+queue,algorithm,total_movement
+Textbook queue,FCFS,640
+Textbook queue,SSTF,236
+Textbook queue,SCAN,331
+Textbook queue,C-SCAN,382
+Textbook queue,LOOK,299
+Textbook queue,C-LOOK,322
+Random 20 req (seed 11),FCFS,887
+Random 20 req (seed 11),SSTF,275
+Random 20 req (seed 11),SCAN,275
+Random 20 req (seed 11),C-SCAN,375
+Random 20 req (seed 11),LOOK,275
+Random 20 req (seed 11),C-LOOK,329
+Clustered near head,FCFS,253
+Clustered near head,SSTF,177
+Clustered near head,SCAN,315
+Clustered near head,C-SCAN,397
+Clustered near head,LOOK,217
+Clustered near head,C-LOOK,239

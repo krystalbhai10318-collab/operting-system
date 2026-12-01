@@ -1,0 +1,10 @@
+string,algorithm,1_frames,2_frames,3_frames,4_frames,5_frames,6_frames,7_frames
+textbook,FIFO,20,15,15,10,9,6,6
+textbook,LRU,20,17,12,8,7,6,6
+textbook,OPT,20,13,9,8,7,6,6
+belady,FIFO,12,12,9,10,5,5,5
+belady,LRU,12,12,10,8,5,5,5
+belady,OPT,12,9,7,6,5,5,5
+locality,FIFO,24,24,9,9,9,6,6
+locality,LRU,24,24,9,9,9,6,6
+locality,OPT,24,16,9,8,7,6,6

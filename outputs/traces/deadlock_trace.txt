@@ -1,0 +1,6 @@
+Safe state: True   sequence: P1 -> P3 -> P4 -> P0 -> P2
+Need matrix: [[7, 4, 3], [1, 2, 2], [6, 0, 0], [0, 1, 1], [4, 3, 1]]
+
+Request P1 [1, 0, 2]: granted=True (state stays safe)
+Then request P0 [0, 2, 0]: granted=False (granting would leave an UNSAFE state)
+Detection example: deadlocked=True processes=['P1', 'P2', 'P3', 'P4']

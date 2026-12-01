@@ -1,0 +1,4 @@
+strategy,unplaced,internal_fragmentation,utilisation_pct
+first-fit,1,559,43.6
+best-fit,0,433,68.6
+worst-fit,1,659,43.6
